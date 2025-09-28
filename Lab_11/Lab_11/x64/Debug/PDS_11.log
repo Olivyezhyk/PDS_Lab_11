@@ -1,0 +1,6 @@
+﻿  Source.cpp
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №11\Lab_11-main\Lab_11\Graph.h(27,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source.cpp')
+  
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №11\Lab_11-main\Lab_11\Source.cpp(22,23): warning C4018: '<': signed/unsigned mismatch
+  PDS_11.vcxproj -> C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №11\Lab_11-main\Lab_11\x64\Debug\Lab_11.exe

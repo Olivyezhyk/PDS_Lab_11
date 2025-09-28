@@ -1,0 +1,9 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(2176,5): warning : The referenced project '..\PDS_11\PDS_11.vcxproj' does not exist.
+  UnitTest1.cpp
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №11\Lab_11-main\Lab_11\Graph.h(27,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №11\Lab_11-main\Lab_11\Graph.cpp(22,8): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+  UnitTest1.vcxproj -> C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №11\Lab_11-main\Lab_11\x64\Debug\UnitTest1.dll
